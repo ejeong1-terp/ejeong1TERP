@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>P7</title>
+  </head>
+  <body>
+    <p style="font-weight: bold; display: inline">Name:</p> 
+    <span>Ethan Jeong</span>
+    <br>
+    <p style="font-weight: bold; display: inline">GitHub Location:</p> 
+    <a href="https://github.com/ejeong1-terp/ejeong1TERP">https://github.com/ejeong1-terp/ejeong1TERP</a>
+    <br>
+    <p style="font-weight: bold; display: inline">Render Location:</p> 
+    <span>Ethan Jeong</span>
+    <br>
+    <p style="font-weight: bold; display: inline">Clearing Database Movies:</p> 
+    <span>Ethan Jeong</span>
+    <br>
+    <p style="font-weight: bold; display: inline">Inserting Movies:</p> 
+    <span>Ethan Jeong</span>
+    <br>
+    <p style="font-weight: bold; display: inline">List Movies:</p> 
+    <span>Ethan Jeong</span>
+  </body>
+</html>
